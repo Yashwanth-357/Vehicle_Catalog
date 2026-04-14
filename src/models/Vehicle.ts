@@ -1,6 +1,6 @@
-import mongoose, { Schema, Document } from 'mongoose';
+import mongoose, { Schema } from 'mongoose';
 
-export interface IVehicle extends Document {
+export interface IVehicle {
   make: string;
   model: string;
   horsepower: number;
