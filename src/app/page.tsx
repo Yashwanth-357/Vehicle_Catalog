@@ -3,6 +3,8 @@ import Image from "next/image";
 import dbConnect from "@/lib/mongodb";
 import Vehicle from "@/models/Vehicle";
 
+export const dynamic = 'force-dynamic';
+
 export default async function Home() {
   await dbConnect();
   
